@@ -1,0 +1,10 @@
+terraform-remote-state/
+├── backend/
+│   ├── main.tf          # Creates S3 + DynamoDB (run once)
+│   └── variables.tf
+├── provider.tf
+├── backend.tf           # Remote backend configuration
+├── main.tf              # Resources using workspaces
+├── variables.tf
+├── outputs.tf
+└── README.md
